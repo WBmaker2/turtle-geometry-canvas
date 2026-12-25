@@ -12,7 +12,7 @@
 
 ## Current Repository State
 
-- `cwd`: `/Users/kimhongnyeon/Dev/codex/turtle-geometry-canvas`
+- `cwd`: `~/Dev/codex/turtle-geometry-canvas`
 - 현재 파일 없음
 - 현재 Git 저장소 아님
 - 구현 시작 시 `git init` 후 첫 커밋부터 쌓는다.
