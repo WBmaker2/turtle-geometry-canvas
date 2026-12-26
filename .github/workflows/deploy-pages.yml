@@ -16,7 +16,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # 설치된 Playwright가 ubuntu-26.04(현재 ubuntu-latest)를 지원하지 않아 24.04로 고정
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
